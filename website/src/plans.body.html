@@ -1,0 +1,115 @@
+<style>
+  .plans { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; max-width: 1440px; margin: 0 auto; }
+  .plan { position: relative; display: flex; flex-direction: column; padding: 40px 34px 34px; min-height: 640px; border-radius: 26px; background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); }
+  .plan.featured { background: radial-gradient(120% 70% at 50% 0%, var(--mark), transparent 70%), var(--surface); box-shadow: inset 0 0 0 1.5px var(--orange); }
+  .plan .tag { position: absolute; top: -12px; left: 26px; padding: 4px 12px; border-radius: 999px; background: var(--orange); color: #0a0a0a; font-size: 12.5px; font-weight: 700; }
+  .plan h3 { margin: 0; font-size: 20px; font-weight: 650; letter-spacing: -.02em; }
+  .plan .for { margin-top: 4px; color: var(--dim); font-size: 14.5px; }
+  .price { display: flex; align-items: baseline; gap: 6px; margin-top: 18px; }
+  .price b { font-size: 46px; font-weight: 600; letter-spacing: -.05em; line-height: 1; }
+  .price span { color: var(--dim); font-size: 15px; }
+  .words { margin-top: 8px; color: var(--body); font-size: 15px; }
+  .words b { color: var(--text); font-weight: 650; }
+  .plan ul { list-style: none; margin: 22px 0 24px; padding: 22px 0 0; border-top: 1px solid var(--line); display: grid; gap: 10px; font-size: 14.5px; color: var(--body); }
+  .plan li { display: flex; gap: 10px; align-items: flex-start; line-height: 1.45; }
+  .plan li::before { content: ''; flex: none; width: 6px; height: 6px; margin-top: 8px; border-radius: 50%; background: var(--orange); }
+  .plan li.head { color: var(--text); font-weight: 600; }
+  .plan li.head::before { display: none; }
+  .plan .btn { margin-top: auto; width: 100%; justify-content: center; cursor: not-allowed; opacity: .75; }
+  .mix { max-width: 1040px; margin: 18px auto 0; color: var(--dim); font-size: 14px; text-align: center; }
+
+  .free { display: flex; align-items: center; justify-content: space-between; gap: 24px; max-width: 1040px; margin: 28px auto 0; padding: 24px 30px; border-radius: 24px; background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); }
+  .free h3 { margin: 0; font-size: 20px; font-weight: 650; }
+  .free p { margin-top: 4px; color: var(--dim); font-size: 14.5px; max-width: 620px; }
+  .free-end { display: flex; align-items: center; gap: 20px; flex: none; }
+  .free-end .price { margin-top: 0; }
+  .free-end .price b { font-size: 34px; }
+
+  .private { max-width: 640px; margin: 0 auto; text-align: center; }
+  .private p { margin-top: 10px; }
+  @media (max-width: 1240px) { .plans { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 880px; } }
+  @media (max-width: 960px) { .plans { grid-template-columns: 1fr; max-width: 480px; } .free { flex-direction: column; align-items: flex-start; } }
+</style>
+
+<section class="block wrap" style="padding-top:140px">
+  <div class="plans">
+    <div class="plan">
+      <h3>Starter</h3>
+      <div class="for">For light, everyday dictation.</div>
+      <div class="price"><b>$5</b><span>/ month</span></div>
+      <div class="words"><b>200,000 words</b> a month</div>
+      <ul>
+        <li>Every Murmint feature, no API keys</li>
+        <li>Auto router picks the model for you</li>
+        <li>Perks via Discord</li>
+      </ul>
+      <a class="btn ghost" aria-disabled="true">Not released yet</a>
+    </div>
+    <div class="plan">
+      <h3>Plus</h3>
+      <div class="for">Twice the words, for people who talk all day.</div>
+      <div class="price"><b>$8</b><span>/ month</span></div>
+      <div class="words"><b>400,000 words</b> a month</div>
+      <ul>
+        <li class="head">Everything in Starter, plus</li>
+        <li>Perks via Discord</li>
+        <li>Faster replies from the team</li>
+      </ul>
+      <a class="btn ghost" aria-disabled="true">Not released yet</a>
+    </div>
+    <div class="plan featured">
+      <span class="tag">Best value</span>
+      <h3>Max</h3>
+      <div class="for">The most words, any model, and the most support.</div>
+      <div class="price"><b>$20</b><span>/ month</span></div>
+      <div class="words"><b>1,000,000 words</b> a month</div>
+      <ul>
+        <li class="head">Everything in Plus, plus</li>
+        <li>Choose any model, or leave it on auto</li>
+        <li>Top priority support, straight from the team</li>
+        <li>Perks via Discord</li>
+      </ul>
+      <a class="btn primary" aria-disabled="true">Not released yet</a>
+    </div>
+    <div class="plan">
+      <h3>Unlimited</h3>
+      <div class="for">No word limit, for people who never stop talking.</div>
+      <div class="price"><b>$40</b><span>/ month</span></div>
+      <div class="words"><b>Unlimited words</b> a month</div>
+      <ul>
+        <li class="head">Everything in Max, plus</li>
+        <li>Unlimited words</li>
+      </ul>
+      <a class="btn ghost" aria-disabled="true">Not released yet</a>
+    </div>
+  </div>
+
+  <div class="free">
+    <div>
+      <h3>Free</h3>
+      <p>Every feature with Murmint's own models on your PC, or your own API keys. Unlimited words, and no account needed. Plans are completely optional.</p>
+    </div>
+    <div class="free-end">
+      <div class="price"><b>$0</b><span>forever</span></div>
+      <a class="btn ghost small" href="/download">Download</a>
+    </div>
+  </div>
+</section>
+
+<section class="block wrap">
+  <div class="private">
+    <h2>Private by design</h2>
+    <p>We don't keep what you say. The app and our server check each other with a one-time key that isn't saved in the app, and you can switch back to your own keys any time.</p>
+  </div>
+</section>
+
+<section class="block wrap">
+  <div class="faq">
+    <h2><span class="dim">Plan</span> questions</h2>
+    <div>
+      <details><summary>How are models picked?</summary><p>On Starter and Plus, Murmint's auto router picks the model for each dictation. On Max you can choose your own, or leave it on auto.</p></details>
+      <details open><summary>If I get a plan, can I still use my own API keys?</summary><p>Yes. Every plan, even the $5 Starter, lets you mix and match your models with the plan and the API keys you already own. For example, use a speech model from your own key and send the text to your plan's formatting, or the other way round.</p></details>
+      <details><summary>Do I need a plan?</summary><p>No. The Free plan has every feature, with Murmint's own models on your PC or your own keys.</p></details>
+    </div>
+  </div>
+</section>

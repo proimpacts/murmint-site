@@ -22,7 +22,7 @@ pub struct Page {
     pub nav: &'static str,
 }
 
-pub const PAGES: [Page; 12] = [
+pub const PAGES: [Page; 13] = [
     Page { file: "index", title: "Murmint | Speak. It types.", desc: "Murmint turns your voice into clean, formatted text in any Windows app. Hold a shortcut, talk, and finished text appears where your cursor is.", nav: "" },
     Page { file: "features", title: "Features | Murmint", desc: "Live transcription, punctuation that follows your pauses, spoken corrections, lists, writing styles, rules and a vocabulary you teach by voice.", nav: "features" },
     Page { file: "how-it-works", title: "How it works | Murmint", desc: "Shortcuts, the three ways to dictate, and everything you can say to Murmint.", nav: "how-it-works" },
@@ -34,13 +34,15 @@ pub const PAGES: [Page; 12] = [
     Page { file: "performance", title: "Performance | Murmint", desc: "How much memory Murmint uses, why it is light, and why it feels quick.", nav: "performance" },
     Page { file: "mission", title: "Mission | Murmint", desc: "Why Murmint exists: voice typing that is fast, light and fair, built on Rust and your own AI services.", nav: "mission" },
     Page { file: "contributors", title: "Contributors | Murmint", desc: "The people behind Murmint.", nav: "contributors" },
+    Page { file: "plans", title: "Plans | Murmint", desc: "Optional plans with the models set up for you. Murmint stays free with its own models or your own API keys, and needs no account.", nav: "plans" },
     Page { file: "faq", title: "FAQ | Murmint", desc: "Is Murmint free, what happens to your data, why Windows shows a security warning, and how to install it.", nav: "faq" },
 ];
 
-const NAV: [(&str, &str, &str); 6] = [
+const NAV: [(&str, &str, &str); 7] = [
     ("/features", "Features", "features"),
     ("/how-it-works", "How it works", "how-it-works"),
     ("/providers", "Providers", "providers"),
+    ("/plans", "Plans", "plans"),
     ("/performance", "Performance", "performance"),
     ("/privacy", "Privacy", "privacy"),
     ("/faq", "FAQ", "faq"),
