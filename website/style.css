@@ -469,3 +469,25 @@ a.inline { color: var(--text); text-decoration: underline; text-decoration-color
 .post p + p { margin-top: 18px; }
 @media (max-width: 820px) { .prose.post { padding: 24px 22px 44px; font-size: 17.5px; } .post h2 { font-size: 28px; margin-top: 48px; padding-top: 36px; } .post .post-avatar { width: 52px; height: 52px; } }
 
+/* the Murmint video, near the bottom of the home page */
+
+/* plans */
+.plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; max-width: 1120px; margin: 0 auto; padding: 18px 0 0; }
+.plans-lead { max-width: 620px; margin: 14px 0 56px; color: var(--dim); }
+.plan { position: relative; display: flex; flex-direction: column; padding: 48px 30px 36px; border-radius: 26px; background: var(--surface); border: 1.5px solid var(--line-2); }
+.plan.featured { border-color: var(--orange); border-radius: 26px 26px 26px 26px; }
+.plan .sticker { position: absolute; top: -18px; left: 50%; transform: translateX(-50%) rotate(var(--tilt)); padding: 5px 16px; border-radius: 10px; background: var(--sticker); color: #0a0a0a; font-size: 17px; font-weight: 700; letter-spacing: -.01em; white-space: nowrap; box-shadow: 0 0 0 4px var(--bg); }
+.plan .ribbon { position: absolute; top: 22px; right: 22px; padding: 4px 12px; border-radius: 999px; background: var(--mark); color: var(--orange); font-size: 13px; font-weight: 650; white-space: nowrap; }
+.plan .for { color: var(--dim); font-size: 14px; letter-spacing: .02em; }
+.price { display: flex; align-items: baseline; gap: 6px; margin-top: 18px; }
+.price b { font-size: 50px; font-weight: 600; letter-spacing: -.05em; line-height: 1; }
+.price span { color: var(--dim); font-size: 15px; }
+.words { margin-top: 10px; color: var(--body); font-size: 15px; }
+.words b { color: var(--text); font-weight: 650; }
+.plan .btn { margin-top: 26px; width: 100%; cursor: not-allowed; opacity: .8; }
+.plan ul { list-style: none; margin: 26px 0 0; padding: 26px 0 0; border-top: 1px solid var(--line); display: grid; gap: 12px; font-size: 14.5px; color: var(--body); }
+.plan li { display: flex; gap: 12px; align-items: flex-start; line-height: 1.45; }
+.plan li::before { content: ''; flex: none; width: 5px; height: 10px; margin: 3px 3px 0 4px; border: solid var(--orange); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.plan li.head { color: var(--text); font-weight: 600; }
+.plan li.head::before { display: none; }
+@media (max-width: 960px) { .plans { grid-template-columns: 1fr; max-width: 480px; row-gap: 44px; } .plan { min-height: 0; } }

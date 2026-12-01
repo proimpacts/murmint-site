@@ -38,11 +38,10 @@ pub const PAGES: [Page; 13] = [
     Page { file: "faq", title: "FAQ | Murmint", desc: "Is Murmint free, what happens to your data, why Windows shows a security warning, and how to install it.", nav: "faq" },
 ];
 
-const NAV: [(&str, &str, &str); 7] = [
+const NAV: [(&str, &str, &str); 6] = [
     ("/features", "Features", "features"),
     ("/how-it-works", "How it works", "how-it-works"),
     ("/providers", "Providers", "providers"),
-    ("/plans", "Plans", "plans"),
     ("/performance", "Performance", "performance"),
     ("/privacy", "Privacy", "privacy"),
     ("/faq", "FAQ", "faq"),
