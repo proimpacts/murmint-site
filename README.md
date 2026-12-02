@@ -39,6 +39,8 @@ PUBLIC_URL=http://localhost:8080
 
 Add `<PUBLIC_URL>/auth/discord/callback` as a redirect in the Discord Developer Portal.
 
+Paid plans (Stripe Checkout, product keys and instant alpha access) are explained, with setup and deployment steps, in [docs/plans-and-product-keys.md](docs/plans-and-product-keys.md).
+
 ## Editing pages
 
 Change a file in `website/src/`, then run the `build` command again. It wraps each page in the shared header and footer and writes `website/<page>.html`.
